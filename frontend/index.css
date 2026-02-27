@@ -1,0 +1,604 @@
+*
+{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.sections{
+    background-image: url(./assests/houseboat-alappuzha-backwaters-kerala_78361-13401.avif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width:100%;
+    height: 100vh;
+    position: relative;
+}
+.hero{
+    position: absolute;
+    top:77%;
+    right: 27%;
+    color: rgba(255, 255, 255, 0.795);
+    font-size: 27px;
+
+}
+.hero button{
+    padding:10px;
+    border-radius: 30px;
+    font-size: 25px;
+    display: flex;
+   margin: auto;
+   background-color: rgba(255, 255, 255, 0.76);
+   
+   border:0;
+   outline: 0;
+}
+.hero a{
+    text-decoration: none;
+}
+.head{
+    margin-bottom: 30px;
+}
+.nature{
+    display: flex;
+flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap:55px;
+    padding: 15px;
+    font-size: 28px;
+
+}
+
+.leaf{
+    color: green;
+}
+.nature ul{
+    list-style-type: none;
+
+}
+.checking
+{
+    display: none;
+}
+#check{
+    display: none;
+}
+
+.nature li{
+    display: inline-block;
+    padding:15px;
+}
+
+
+.nature a{
+    text-decoration: none;
+    color: black;
+}
+
+
+.tour{
+    margin-top: 50px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap:30px;
+    line-height: 2;
+    font-size:23px;
+    
+}
+
+img{
+    border-radius: 30px;
+    width:100%;
+    height: 100%;
+}
+.card{
+    width:800px;
+    height: 650px;
+    text-align: justify;
+    padding: 20px;
+}
+.card h1{
+    text-align: center;
+}
+.cards{
+    width:650px;
+    height: 600px;
+    margin-bottom: 30px;;
+   
+}
+.destination{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:30px;
+    margin-bottom: 50px;
+}
+
+
+.destination h1{
+    text-align: center;
+    color: rgba(0, 0, 0, 0.568);
+
+}
+.top{
+    text-align: center;
+     color: rgba(0, 0, 0, 0.815);
+    font-size: 45px;
+    margin: 30px;
+    
+    
+}
+.jackfruit{
+    background-image: url("./assests/900034148cdbaff97518a3a6a13c2ddd.jpg");
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+    position: relative;
+    margin-bottom: 40px;
+    
+}
+.jackfruit h1{
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    position:absolute;
+    left:23%;
+    top:50%;
+    font-size: 50px;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.817);
+    
+}
+.jackfruit button{
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    position:absolute;
+    left:43%;
+    top:67%;
+    font-size: 35px;
+    border-radius: 30px;
+    padding:15px;
+    outline: 0;
+    border: 0;
+font-weight: bold;
+color:rgba(255, 255, 255, 0.881);
+    background-color: rgba(230, 223, 223, 0.418);
+}
+.jackfruit button a{
+    text-decoration: none;
+}
+
+.function{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    gap:15px;
+    margin-bottom: 50px;
+}
+.onam {
+  position: relative;
+  width: 450px;
+  height: 500px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.onam img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.name {
+  position: absolute;
+  bottom: 0;                
+  left: 0;
+  width: 100%;              
+  text-align: center;
+  font-size: 20px;
+  color: black;
+  background-color: rgba(255, 255, 255, 0.6); 
+  padding: 10px 0;          
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  opacity: 0;                 
+  transition: opacity 0.3s ease;
+}
+
+.onam.active .name {
+  opacity: 1;                
+}
+footer p{
+    font-size: 30px;
+    text-align: center;
+    margin-top: 40px;
+}
+.whole{
+    padding:30px;
+   height: 300px;
+   background-color: rgba(9, 140, 180, 0.363);;
+   font-weight: bolder;
+   
+
+}
+.natures{
+      display: flex;
+flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap:55px;
+    padding: 15px;
+    font-size: 28px;
+    color:black;
+margin-top: 30px;
+
+}
+.logo{
+    text-align: center;
+    margin-top: 25px;
+    font-size: 23px;
+}
+.nature a{
+    text-decoration: none;
+    color: black;
+}
+.natures a{
+    text-decoration: none;
+    color: black;
+}
+
+
+
+.effect {
+  position: relative;
+  width: 530px;
+  height: 600px;
+  overflow: hidden;
+   border-radius: 30px; 
+}
+
+.natural {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+  top: -100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+
+  padding: 30px;
+  text-align: left;
+
+  transition: top 0.5s ease;
+}
+
+.effect.active .overlay {
+  top: 0;
+}
+
+.overlay h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.overlay p {
+  font-size: 18px;
+}
+
+
+
+
+@media (min-width: 0px) and (max-width: 768px) {
+
+    .sections {
+        height: 100vh;  
+        background-position: center;
+        background-size: cover;
+    }
+
+    .hero {
+        top: 83%;                
+        left: 50%;               
+        transform: translate(-50%, -50%);
+        font-size: 16px;        
+        text-align: center;   
+        right: auto;   
+        font-weight: bold;           
+    }
+
+    .hero button {
+        font-size: 18px;         
+        padding: 8px 15px;       
+        margin: auto;            
+        display: block;          
+    }
+    
+     .nature{
+        padding:8px;
+        text-align: center;
+        align-items: center;
+        font-size: 20px;
+       
+        text-align: center;
+        justify-content: space-between;
+    }
+    
+    .navbar h1{
+        font-size: 20px;
+    }
+    .nature ul{
+        display: none;
+        background-color: rgba(6, 132, 146, 0.856);
+    }
+    .nature ul a{
+        color: aliceblue;
+
+    }
+    .checking{
+        display: block;
+    }
+    #check:checked~ul{
+        display: flex;
+        flex-direction:column ;
+        position: fixed;
+        top:70px;
+        left:0px;
+        width:100%;
+        align-items: center;
+    }
+    .nature a {
+        text-decoration: none;
+    }
+     .natures {
+        flex-direction: column;
+
+        font-size: 20px;
+        text-align: center;
+    }
+    
+
+    /* Tour section */
+    .tour {
+        flex-direction: column;
+        gap: 15px;
+        font-size: 18px;
+    }
+
+    /* Cards */
+    .card, .cards {
+        width: 90%;
+        height: auto;
+    }
+
+    /* Destinations */
+    .destination {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* Jackfruit section */
+    .jackfruit h1 {
+        font-size: 40px;
+        left: 1%;
+        top: 40%;
+        text-align: center;
+    }
+
+    .jackfruit button {
+        font-size: 25px;
+        left: 30%;
+        padding: 10px;
+    }
+
+    
+    .function {
+        gap: 10px;
+    }
+
+    
+    .onam {
+        width: 100%;
+        height: 350px;
+    }
+
+    /* Overlay effect */
+    .effect {
+        width: 90%;
+        height: 400px;
+    }
+    
+    
+
+    footer p {
+        font-size: 20px;      
+        margin-top: 20px;      
+        text-align: center;
+    }
+
+    .whole {
+        padding: 20px;         
+        height: auto;          
+        font-weight: bolder;
+    }
+
+    .natures {
+        flex-direction: column; 
+        gap: 15px;               
+        font-size: 20px;       
+        margin-top: 20px;
+        padding: 10px;
+        align-items: center;
+    }
+
+    .logo {
+        font-size: 18px;        
+        margin-top: 15px;
+        text-align: center;
+    }
+
+    .nature a, .natures a {
+        text-decoration: none;
+        color: black;
+        text-align: center;    
+    }
+}
+
+
+
+    /* Hero section */
+   @media (min-width: 768px) and (max-width: 1024px) {
+    .hero {
+        top: auto;          
+        bottom: 6%;        
+        left: 47%;          
+        transform: translateX(-50%); 
+        font-size: 24px;    
+        text-align: center; 
+    }
+
+    .hero button {
+        font-size: 22px;
+        padding: 8px 20px;
+    }
+    .head{
+        font-size: 40px;
+        width:538px;
+
+    }
+
+.nature{
+padding:8px;
+text-align: center;
+align-items: center;
+font-size: 25px;
+justify-content: space-between;
+    }
+    .nature ul{
+        display: none;
+        background-color:  rgba(6, 132, 146, 0.856);;
+    }
+    .nature ul a{
+        color: aliceblue;
+
+    }
+    .checking{
+        display: block;
+    }
+    #check:checked~ul{
+        display: flex;
+        flex-direction:column ;
+        position: fixed;
+        top:70px;
+        left:0px;
+        width:100%;
+        align-items: center;
+    }
+    
+     .natures {
+        gap: 30px;
+        font-size: 24px;
+    }
+
+    /* Tour section */
+    .tour {
+        gap: 20px;
+        font-size: 20px;
+        flex-wrap: wrap;
+    }
+
+    /* Cards */
+    .card, .cards {
+        width: 80%;
+        height: auto;
+    }
+
+    /* Destinations */
+    .destination {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    /* Jackfruit section */
+    .jackfruit h1 {
+        font-size: 45px;
+        top: 45%;
+    }
+
+    .jackfruit button {
+        font-size: 30px;
+        left: 40%;
+        padding: 12px;
+    }
+
+    
+    .function {
+        gap: 12px;
+    }
+
+    
+    .onam {
+        width: 49%;
+        height: 400px;
+    }
+
+    /* Overlay effect */
+    .effect {
+        width: 80%;
+        height: 450px;
+    }
+     
+    
+    footer p {
+        font-size: 25px;      
+        margin-top: 30px;
+        text-align: center;
+    }
+
+    .whole {
+        padding: 25px;        
+        height: auto;         
+        font-weight: bolder;
+    }
+
+    .natures {
+        flex-direction: row;    
+        flex-wrap: wrap;        
+        gap: 25px;              
+        font-size: 22px;        
+        margin-top: 25px;
+        padding: 15px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .logo {
+        font-size: 20px;        
+        margin-top: 20px;
+        text-align: center;
+    }
+
+    .nature a, .natures a {
+        text-decoration: none;
+        color: black;
+        text-align: center;
+    }
+   }
